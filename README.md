@@ -31,7 +31,7 @@
 
 1. **Клонирование и настройка**
 ```bash
-git clone [<repository-url>](https://github.com/AndreyDovnar/effective-mobile-ui-tests.git)
+git clone https://github.com/AndreyDovnar/effective-mobile-ui-tests.git
 cd effective-mobile-ui-tests
 
 # Создание виртуального окружения (опционально)
