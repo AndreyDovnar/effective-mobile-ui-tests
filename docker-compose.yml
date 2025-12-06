@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  tests:
+    build: .
+    container_name: effective-mobile-ui-tests
+    volumes:
+      - ./allure-results:/app/allure-results
+      - ./reports:/app/reports
+    environment:
+      - PYTHONPATH=/app
+      - HEADLESS=true
+    networks:
+      - test-network
+
+networks:
+  test-network:
+    driver: bridge
